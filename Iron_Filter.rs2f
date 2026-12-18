@@ -10,11 +10,13 @@ meta { name = "Iron Filter"; description = "A Filter for the Ironman Experience.
 
 
 
+
 /*@ define:module:greetings
 name: Welcome to Iron Filter
 description:
     This is filter made for Ironman players. Sit back, relax, and turn off item value. Items are organized into different tiers base on value to ironman, rather than GE price. 
 */
+
 
 
 
@@ -93,6 +95,7 @@ type: boolean
 group: Show
 */
 #define ENABLE_UIM_DEATH_PILES false
+
 
 
 
@@ -288,6 +291,7 @@ rule (ENABLE_UIM_DEATH_PILES && ((area:[3238, 6066, 0, 3284, 6102, 0] || area:[2
 rule (ENABLE_UIM_DEATH_PILES && ((area:[3238, 6066, 0, 3284, 6102, 0] || area:[2958, 3335, 0, 2983, 3355, 0] || area:[3088, 3468, 0, 3092, 3470, 0] || area:[3042, 3480, 1, 3062, 3501, 1] || area:[2672, 3305, 0, 2678, 3312, 0]  || area:[1794, 9479, 0, 1856, 9538, 0]  || area:[3206, 9600, 0, 3237, 9628, 0]) && value:>=UIM_FALLBACK_VALUE_C)) {UIM_FALLBACK_C_STYLE}
 rule (ENABLE_UIM_DEATH_PILES && ((area:[3238, 6066, 0, 3284, 6102, 0] || area:[2958, 3335, 0, 2983, 3355, 0] || area:[3088, 3468, 0, 3092, 3470, 0] || area:[3042, 3480, 1, 3062, 3501, 1] || area:[2672, 3305, 0, 2678, 3312, 0]  || area:[1794, 9479, 0, 1856, 9538, 0]  || area:[3206, 9600, 0, 3237, 9628, 0]) && value:>=UIM_FALLBACK_VALUE_D)) {UIM_FALLBACK_D_STYLE}
 rule (ENABLE_UIM_DEATH_PILES && ((area:[3238, 6066, 0, 3284, 6102, 0] || area:[2958, 3335, 0, 2983, 3355, 0] || area:[3088, 3468, 0, 3092, 3470, 0] || area:[3042, 3480, 1, 3062, 3501, 1] || area:[2672, 3305, 0, 2678, 3312, 0]  || area:[1794, 9479, 0, 1856, 9538, 0]  || area:[3206, 9600, 0, 3237, 9628, 0]) && value:>=UIM_FALLBACK_VALUE_E)) {UIM_FALLBACK_E_STYLE}
+
 
 
 
@@ -773,6 +777,7 @@ group: Extra Food & Potions
 
 
 
+
 /*@ define:module:uniques
 name: Uniques 
 subtitle: Style your Collection Log drops
@@ -983,6 +988,7 @@ group: Custom Uniques
 #define UNIQUE_CUSTOM_C_NAMES ["Looting bag note","looting bag"]
 
 rule (name:UNIQUE_CUSTOM_C_NAMES) {UNIQUE_C_STYLE}
+
 
 
 
@@ -2584,6 +2590,7 @@ SUPPLY_DROP_RULESET([2378,9415,0,2429,9471,0], SMOKE_DEVILS_SUPPLY)
 
 
 
+
 /*@ define:module:boss_pvm
 name: Bosses
 subtitle: Set Unique Tiers, Hide Drops, and Highlight Supplies
@@ -3657,7 +3664,7 @@ label: Sound ID
 type: number
 group: Duke Sucellus
 */
-#define DUKE_SUCELLUS_PERFECT_SOUND 3018
+#define DUKE_SUCELLUS_PERFECT_SOUND 2596
 
 #define DUKE_SUCELLUS_PERFECT_ITEMS name:"Bronze chainbody" && quantity:==17) || (name:"Mithril chainbody" && quantity:==7) || (name:"Adamant chainbody" && quantity:==7) || (name:"Dragon platelegs" && quantity:==7) || (name:"Coal" && quantity:==325) || (name: "Adamantite ore" && quantity:==112) || (name:"Rune javelin tips" && quantity:== 90) || (name:"Dragon javelin tips" && quantity:== 90) || (name:"Uncut ruby" && quantity:== 62) || (name:"Uncut diamond" && quantity:== 62) || (name:"Runite ore" && quantity:==45) || (name:"Dragon arrowtips" && quantity:==250) || (name:"Pure essence" && quantity:==300) || (name:"Iron ore" && quantity:==95) || (name:"Mithril ore" && quantity:==50) || (name:"Sapphire" && quantity:==42) || (name:"Emerald" && quantity:==42) || (name:"Ruby" && quantity:==42) || (name:"Bronze bar" && quantity:==95) || (name:"Raw sea turtle" && quantity:==300) || (name:"Chaos rune" && quantity:==150) || (name:"Mist rune" && quantity:==150) || (name:"Soul rune" && quantity:==1000) || (name:"Air rune" && quantity:==300
 
@@ -4283,14 +4290,14 @@ label: Enable Sound on MVP
 type: boolean
 group: Hueycoatle
 */
-#define ENABLE_HUEYCOATL_MVP false
+#define ENABLE_HUEYCOATL_MVP true
 
 /*@ define:input:boss_pvm
 label: Sound ID
 type: number
 group: Hueycoatle
 */
-#define HUEYCOATL_MVP_SOUND 3018
+#define HUEYCOATL_MVP_SOUND 2596
 
 AREA_UNHIDE(area:[1501,3268,0,1538,3298,0] && name:"Big Bones" && ENABLE_HUEYCOATL_MVP && ownership:1)
 
@@ -4781,7 +4788,7 @@ label: Sound ID
 type: number
 group: The Leviathan
 */
-#define LEVIATHAN_PERFECT_SOUND 3018
+#define LEVIATHAN_PERFECT_SOUND 2596
 
 #define LEVIATHAN_PERFECT_ITEMS name:"Coal" && quantity:==292) || (name:"Gold ore" && quantity:==101) || (name:"Dragon javelin tips" && quantity:==81) || (name:"Anglerfish" && quantity:==6) || (name:"Uncut ruby" && quantity:==56) || (name: "Uncut diamond" && quantity:==56) || (name:"Runite ore" && quantity:== 40) || (name:"Dragon bolts (unf)" && quantity:== 225) || (name:"Pure essence" && quantity:== 270) || (name:"Iron ore" && quantity:== 85) || (name:"Silver ore" && quantity:==85) || (name:"Adamantite ore" && quantity:==85) || (name:"Sapphire" && quantity:==38) || (name:"Emerald" && quantity:==38) || (name:"Ruby" && quantity:==38) || (name:"Onyx bolt tips" && quantity:==135) || (name:"Raw manta ray" && quantity:==270) || (name:"Rune arrow" && quantity:==81) || (name:"Smoke rune" && quantity:==450) || (name:"Soul rune" && quantity:==900) || (name:"Bronze arrow" && quantity:==94) || (name:"Mithril arrow" && quantity:==94) || (name:"Adamant arrow" && quantity:==94) || (name:"Body rune" && quantity:==270) || (name:"Earth rune" && quantity:==270
 
@@ -5007,14 +5014,14 @@ label: Enable Sound on MVP
 type: boolean
 group: Nex
 */
-#define ENABLE_NEX_MVP false
+#define ENABLE_NEX_MVP true
 
 /*@ define:input:boss_pvm
 label: Sound ID
 type: number
 group: Nex
 */
-#define NEX_MVP_SOUND 3018
+#define NEX_MVP_SOUND 2596
 
 AREA_UNHIDE(area:[1501,3268,0,1538,3298,0] && name:"Big Bones" && ENABLE_NEX_MVP && ownership:1)
 
@@ -5096,14 +5103,14 @@ label: Enable Sound on MVP
 type: boolean
 group: The Nightmare
 */
-#define ENABLE_NIGHTMARE_MVP false
+#define ENABLE_NIGHTMARE_MVP true
 
 /*@ define:input:boss_pvm
 label: Sound ID
 type: number
 group: The Nightmare
 */
-#define NIGHTMARE_MVP_SOUND 3018
+#define NIGHTMARE_MVP_SOUND 2596
 
 AREA_UNHIDE(area:[3830,9910,3,3914,9988,3] && name:"Big Bones" && ENABLE_NIGHTMARE_MVP && ownership:1)
 
@@ -5889,7 +5896,7 @@ label: Sound ID
 type: number
 group: Vardorvis
 */
-#define VARDORVIS_PERFECT_SOUND 1794
+#define VARDORVIS_PERFECT_SOUND 2596
 
 #define VARDORVIS_PERFECT_ITEMS name:"Coal" && quantity:==195) || (name:"Adamantite ore" && quantity:==67) || (name:"Rune javelin tips" && quantity:==54) || (name:"Dragon javelin tips" && quantity:==54) || (name:"Uncut ruby" && quantity:==37) || (name:"Uncut diamond" && quantity:==37) || (name:"Runite ore" && quantity:==27) || (name:"Dragon dart tip" && quantity:==150) || (name:"Pure essence" && quantity:==180) || (name:"Iron ore" && quantity:==57) || (name:"Silver ore" && quantity:==57) || (name:"Mithril ore" && quantity:==57) || (name:"Sapphire" && quantity:==25) || (name:"Emerald" && quantity:==25) || (name:"Ruby" && quantity:==25) || (name:"Raw shark" && quantity:==300) || (name:"Lava rune" && quantity:==300) || (name:"Blood rune" && quantity:==300) || (name:"Soul rune" && quantity:==600) || (name:"Bronze javelin" && quantity:==63) || (name:"Mithril javelin" && quantity:==63) || (name:"Adamant javelin" && quantity:==63) || (name:"Onyx bolts (e)" && quantity:==90) || (name:"Mind rune" && quantity:==180) || (name:"Fire rune" && quantity:==180
 
@@ -5981,14 +5988,14 @@ label: Enable Sound on MVP
 type: boolean
 group: Venenatis and Spindel
 */
-#define ENABLE_VENENATIS_AND_SPINDEL_MVP false
+#define ENABLE_VENENATIS_AND_SPINDEL_MVP true
 
 /*@ define:input:boss_pvm
 label: Sound ID
 type: number
 group: Venenatis and Spindel
 */
-#define VENENATIS_AND_SPINDEL_MVP_SOUND 3018
+#define VENENATIS_AND_SPINDEL_MVP_SOUND 2596
 
 AREA_UNHIDE(area:[3403,10183,2,3443,10225,2] && name:"Big Bones" && ENABLE_VENENATIS_AND_SPINDEL_MVP && ownership:1)
 AREA_UNHIDE(area:[1608,11527,2,1652,11569,2] && name:"Big Bones" && ENABLE_VENENATIS_AND_SPINDEL_MVP && ownership:1)
@@ -6075,14 +6082,14 @@ label: Enable Sound on MVP
 type: boolean
 group: Vet'ion and Calver'ion
 */
-#define ENABLE_VETION_AND_CALVARION_MVP false
+#define ENABLE_VETION_AND_CALVARION_MVP true
 
 /*@ define:input:boss_pvm
 label: Sound ID
 type: number
 group: Vet'ion and Calver'ion
 */
-#define VETION_AND_CALVARION_MVP_SOUND 3018
+#define VETION_AND_CALVARION_MVP_SOUND 2596
 
 AREA_UNHIDE(area:[3283,10190,1,3307,10216,1] && name:"Big Bones" && ENABLE_VETION_AND_CALVARION_MVP && ownership:1)
 AREA_UNHIDE(area:[1877,11533,1,1898,11560,1] && name:"Big Bones" && ENABLE_VETION_AND_CALVARION_MVP && ownership:1)
@@ -6254,7 +6261,7 @@ label: Sound ID
 type: number
 group: The Whisperer
 */
-#define WHISPERER_PERFECT_SOUND 1794
+#define WHISPERER_PERFECT_SOUND 2596
 
 #define WHISPERER_PERFECT_ITEMS name:"Battlestaff" && quantity:==105) || (name:"Bronze longsword" && quantity:==24) || (name:"Mithril longsword" && quantity:==10) || (name:"Adamant longsword" && quantity:==14) || (name:"Dragon plateskirt" && quantity:==10) || (name:"Coal" && quantity:==455) || (name:"Adamantite ore" && quantity:==157) || (name:"Dragon javelin tips" && quantity:==126) || (name:"Runite bolts (unf)" && quantity:==126) || (name:"Uncut ruby" && quantity:==87) || (name:"Uncut diamond" && quantity:==87) || (name:"Runite ore" && quantity:==63) || (name:"Pure essence" && quantity:==420) || (name:"Iron ore" && quantity:==133) || (name:"Gold ore" && quantity:==133) || (name:"Mithril ore" && quantity:==133) || (name:"Sapphire" && quantity:==59) || (name:"Emerald" && quantity:==59) || (name:"Ruby" && quantity:==59) || (name:"Raw monkfish" && quantity:==1050) || (name:"Steam rune" && quantity:==700) || (name:"Death rune" && quantity:==700) || (name:"Soul rune" && quantity:==1400) || (name:"Water rune" && quantity:==420) || (name:"Chaos rune" && quantity:==210
 
@@ -6526,14 +6533,14 @@ label: Enable Sound on MVP
 type: boolean
 group: Zalcano
 */
-#define ENABLE_ZALCANO_MVP false
+#define ENABLE_ZALCANO_MVP true
 
 /*@ define:input:boss_pvm
 label: Sound ID
 type: number
 group: Zalcano
 */
-#define ZALCANO_MVP_SOUND 1794
+#define ZALCANO_MVP_SOUND 2596
 
 AREA_UNHIDE(area:[3020,6036,0,3048,6064,0] && name:"Infernal ashes" && ENABLE_ZALCANO_MVP && ownership:1)
 
@@ -6812,6 +6819,7 @@ rule (name:WILDERNESS_BOSSES_C_UNIQUES) {UNIQUE_C_STYLE}
 
 
 
+
 /*@ define:module:cox
 name: Chambers of Xeric
 subtitle: Set Unique Teirs, Hide Drops, and Highlight Supplies
@@ -7050,6 +7058,7 @@ rule (area:[3210,5120,0,3369,5776,1] && name:SHOW_COX) {hidden = false;}
 
 
 
+
 /*@ define:module:tob
 name: Theatre of Blood
 subtitle: Set Unique Teirs, Hide Drops, and Highlight Supplies
@@ -7123,6 +7132,7 @@ exampleItem: Dawnbringer
 #define TOB_DAWNBRINGER hidden = false;textColor = "#ffff0000";backgroundColor = "#ffffffff";borderColor = "#ffff0000";menuTextColor = "#ffff0000";textAccent = 2;fontType = 2;showLootbeam = true;highlightTile = true;icon = CurrentItem();
 
 rule (name:"Dawnbringer") {TOB_DAWNBRINGER}
+
 
 
 
@@ -7259,6 +7269,7 @@ group: Red-X
 
 
 rule (area:[3786,5398,0,3828,5419,0] && ownership:2 && ENABLE_TOA_REDX) {TOA_REDX_STYLE}
+
 
 
 
@@ -7404,6 +7415,7 @@ exampleItem: Reward casket (master)
 #define CASKET_MASTER_STYLE textColor = "#ffe40f0f";backgroundColor = "#ffffffff";borderColor = "#ffc90808";textAccent = 1;fontType = 2;
 
 rule (name:["Reward casket (master)"]) {CASKET_MASTER_STYLE}
+
 
 
 
@@ -7860,6 +7872,7 @@ group: Shared Clue Uniques
 #define PURPLE_SWEETS_C_QUANTITY 0
  
 rule (name:"Purple sweets" && quantity:>=PURPLE_SWEETS_C_QUANTITY) {UNIQUE_C_STYLE}
+
 
 
 
@@ -8357,6 +8370,7 @@ rule (name:EXTRA_FOOD_27_NAMES && noted:false) {EXTRA_FOOD_27_STYLE}
 rule (name:EXTRA_FOOD_28_NAMES && noted:false) {EXTRA_FOOD_28_STYLE}
 rule (name:EXTRA_FOOD_29_NAMES && noted:false) {EXTRA_FOOD_29_STYLE}
 rule (name:EXTRA_FOOD_30_NAMES && noted:false) {EXTRA_FOOD_30_STYLE}
+
 
 
 
@@ -9654,6 +9668,7 @@ apply ((PERFECT_KILL_LISTS)))) {menuSort = -50000;}
 
 
 
+
 /*@ define:module:currency
 name: Currency
 subtitle: Used to Trade with other Players and Vendors
@@ -10031,6 +10046,7 @@ rule (name:"Numulite" && quantity:>=NUMALITE_MIN_QUANT && quantity:>=NUMALITE_E_
 
 
 
+
 /*@ define:module:alchs
 name: Alchs
 subtitle: Turn Everything to Gold
@@ -10172,6 +10188,7 @@ rule (name:ALCHS_NAMES && !name:ALCHS_BAD_NAMES && havalue:>=ALCHS_MIN_VALUE && 
 rule (name:ALCHS_NAMES && !name:ALCHS_BAD_NAMES && havalue:>=ALCHS_MIN_VALUE && havalue:>=ALCHS_C_VALUE) {ALCHS_C_STYLE}
 rule (name:ALCHS_NAMES && !name:ALCHS_BAD_NAMES && havalue:>=ALCHS_MIN_VALUE && havalue:>=ALCHS_D_VALUE) {ALCHS_D_STYLE}
 rule (name:ALCHS_NAMES && !name:ALCHS_BAD_NAMES && havalue:>=ALCHS_MIN_VALUE && havalue:>=ALCHS_E_VALUE) {ALCHS_E_STYLE}
+
 
 
 
@@ -10672,6 +10689,7 @@ rule (name:KEYS_E_NAMES || (KEYS_MOON_KEY_E && id:[30107,30105])) {KEYS_E_STYLE}
 
 
 
+
 /*@ define:module:teleports
 name: Teleports
 subtitle: Teleport Items and Teleport Charges
@@ -11119,6 +11137,7 @@ rule (name:TELEPORTS_E_NAMES) {TELEPORTS_E_STYLE}
 
 
 
+
 /*@ define:module:charges
 name: Item Charges
 subtitle: Charges for Various Items
@@ -11555,6 +11574,7 @@ rule (name:CHARGES_D_NAMES) {CHARGES_D_STYLE}
 rule (name:CHARGES_E_NAMES && quantity:>=CHARGES_E_D_QUANT) {CHARGES_D_STYLE}
 
 rule (name:CHARGES_E_NAMES) {CHARGES_E_STYLE}
+
 
 
 
@@ -12017,6 +12037,7 @@ rule (name:SEEDS_D_NAMES) {SEEDS_D_STYLE}
 rule (name:SEEDS_E_NAMES && quantity:>=SEEDS_E_D_QUANT) {SEEDS_D_STYLE}
 
 rule (name:SEEDS_E_NAMES) {SEEDS_E_STYLE}
+
 
 
 
@@ -12979,6 +13000,7 @@ rule (name:HERBS_E_NAMES) {HERBS_E_STYLE}
 
 
 
+
 /*@ define:module:herblore_secondaries
 name: Herblore Secondaries
 subtitle: Mix with Herbs for Wonderful Potions
@@ -13424,6 +13446,7 @@ rule (name:HERBLORE_SECONDARIES_E_NAMES) {HERBLORE_SECONDARIES_E_STYLE}
 
 
 
+
 /*@ define:module:cooking
 name: Cooking 
 subtitle: Raw Food and other Ingrediants
@@ -13863,6 +13886,7 @@ rule (name:COOKING_D_NAMES) {COOKING_D_STYLE}
 rule (name:COOKING_E_NAMES && quantity:>=COOKING_E_D_QUANT) {COOKING_D_STYLE}
 
 rule (name:COOKING_E_NAMES) {COOKING_E_STYLE}
+
 
 
 
@@ -14747,6 +14771,7 @@ rule (name:BLIGHTED_FOOD_AND_POTS_STOCKPILE_E_NAMES) {BLIGHTED_FOOD_AND_POTS_STO
 
 
 
+
 /*@ define:module:runes
 name: Runes
 subtitle: Cast some Magic Spells
@@ -15185,6 +15210,7 @@ rule (name:RUNES_D_NAMES) {RUNES_D_STYLE}
 rule (name:RUNES_E_NAMES && quantity:>=RUNES_E_D_QUANT) {RUNES_D_STYLE}
 
 rule (name:RUNES_E_NAMES) {RUNES_E_STYLE}
+
 
 
 
@@ -15635,6 +15661,7 @@ rule (name:ORES_AND_BARS_E_NAMES) {ORES_AND_BARS_E_STYLE}
 
 
 
+
 /*@ define:module:logs
 name: Logs
 subtitle: Collect all sorts of Wood
@@ -16073,6 +16100,7 @@ rule (name:LOGS_D_NAMES) {LOGS_D_STYLE}
 rule (name:LOGS_E_NAMES && quantity:>=LOGS_E_D_QUANT) {LOGS_D_STYLE}
 
 rule (name:LOGS_E_NAMES) {LOGS_E_STYLE}
+
 
 
 
@@ -16523,6 +16551,7 @@ rule (name:PLANKS_E_NAMES) {PLANKS_E_STYLE}
 
 
 
+
 /*@ define:module:crafting
 name: Crafting Materials
 subtitle: Gems & Leathers
@@ -16961,6 +16990,7 @@ rule (name:CRAFTING_D_NAMES) {CRAFTING_D_STYLE}
 rule (name:CRAFTING_E_NAMES && quantity:>=CRAFTING_E_D_QUANT) {CRAFTING_D_STYLE}
 
 rule (name:CRAFTING_E_NAMES) {CRAFTING_E_STYLE}
+
 
 
 
@@ -18314,6 +18344,7 @@ rule (name:PRAYER_HEADS_E_NAMES) {PRAYER_HEADS_E_STYLE}
 
 
 
+
 /*@ define:module:fletching
 name: Fletching
 subtitle: Creating Ranged Weapons and Ammo
@@ -18759,6 +18790,7 @@ rule (name:FLETCHING_E_NAMES) {FLETCHING_E_STYLE}
 
 
 
+
 /*@ define:module:dragon_gear
 name: Dragon Gear
 subtitle: Made from Real Dragons
@@ -19198,6 +19230,7 @@ rule (name:DRAGON_GEAR_D_NAMES) {DRAGON_GEAR_D_STYLE}
 rule (name:DRAGON_GEAR_E_NAMES && quantity:>=DRAGON_GEAR_E_D_QUANT) {DRAGON_GEAR_D_STYLE}
 
 rule (name:DRAGON_GEAR_E_NAMES) {DRAGON_GEAR_E_STYLE}
+
 
 
 
@@ -19651,6 +19684,7 @@ rule (name:RUNITE_GEAR_E_NAMES) {RUNITE_GEAR_E_STYLE}
 
 
 
+
 /*@ define:module:adamantite_gear
 name: Adamantite Gear
 subtitle: The Green Metal
@@ -20090,6 +20124,7 @@ rule (name:ADAMANTITE_GEAR_D_NAMES) {ADAMANTITE_GEAR_D_STYLE}
 rule (name:ADAMANTITE_GEAR_E_NAMES && quantity:>=ADAMANTITE_GEAR_E_D_QUANT) {ADAMANTITE_GEAR_D_STYLE}
 
 rule (name:ADAMANTITE_GEAR_E_NAMES) {ADAMANTITE_GEAR_E_STYLE}
+
 
 
 
@@ -20541,6 +20576,7 @@ rule (name:MITHRIL_GEAR_E_NAMES) {MITHRIL_GEAR_E_STYLE}
 
 
 
+
 /*@ define:module:black_gear
 name: Black Gear
 subtitle: Enlist in the Black Knights Today!
@@ -20979,6 +21015,7 @@ rule (name:BLACK_GEAR_D_NAMES) {BLACK_GEAR_D_STYLE}
 rule (name:BLACK_GEAR_E_NAMES && quantity:>=BLACK_GEAR_E_D_QUANT) {BLACK_GEAR_D_STYLE}
 
 rule (name:BLACK_GEAR_E_NAMES) {BLACK_GEAR_E_STYLE}
+
 
 
 
@@ -21430,6 +21467,7 @@ rule (name:WHITE_GEAR_E_NAMES) {WHITE_GEAR_E_STYLE}
 
 
 
+
 /*@ define:module:steel_gear
 name: Steel Gear
 subtitle: Real Steel
@@ -21875,6 +21913,7 @@ rule (name:STEEL_GEAR_E_NAMES) {STEEL_GEAR_E_STYLE}
 
 
 
+
 /*@ define:module:iron_gear
 name: Iron Gear
 subtitle: BTW 
@@ -22313,6 +22352,7 @@ rule (name:IRON_GEAR_D_NAMES) {IRON_GEAR_D_STYLE}
 rule (name:IRON_GEAR_E_NAMES && quantity:>=IRON_GEAR_E_D_QUANT) {IRON_GEAR_D_STYLE}
 
 rule (name:IRON_GEAR_E_NAMES) {IRON_GEAR_E_STYLE}
+
 
 
 
@@ -22764,6 +22804,7 @@ rule (name:BRONZE_GEAR_E_NAMES) {BRONZE_GEAR_E_STYLE}
 
 
 
+
 /*@ define:module:misc
 name: Miscellaneous
 subtitle: Things Too Small for their own Category  
@@ -22840,6 +22881,7 @@ group: Spicy Stew
 #define ORANGE_SPICE_STYLE textColor = "#ffff8000";menuTextColor = "#ffff8000";
 
 rule (name:"Orange spice*") {ORANGE_SPICE_STYLE}
+
 
 
 
@@ -22949,5 +22991,5 @@ rule (value:>=FALLBACK_VALUE_C) {FALLBACK_C_STYLE}
 rule (value:>=FALLBACK_VALUE_D) {FALLBACK_D_STYLE}
 rule (value:>=FALLBACK_VALUE_E) {FALLBACK_E_STYLE}
 /*@ define:sitemeta
-{"version":1,"source":"https://raw.githubusercontent.com/cwen96/osrs-loot-filter/refs/heads/main/Iron_Filter.rs2f","commit":"28a8d0d525c7ea3758ec940ca8914e7a417218d4","revisionUrl":"https://raw.githubusercontent.com/cwen96/osrs-loot-filter/28a8d0d525c7ea3758ec940ca8914e7a417218d4/Iron_Filter.rs2f","sourceHash":"5d9fa873ae588f2b263ad8a6566eb25ff4877008","name":"Iron Filter","description":"A Filter for the Ironman Experience.     Turn off GE value and enjoy!","config":{"enabledModules":{},"inputConfigs":{"FLETCHING_D_NAMES":{"added":[],"removed":["Rune arrowtips","Amethyst arrowtips","Adamant bolts(unf)","Runite bolts (unf)","Ruby bolt tips","Diamond bolt tips","Dragonstone bolt tips","Amethyst bolt tips","Headless atlatl dart","Atlatl dart tips","Adamant dart tip","Rune dart tip","Amethyst dart tip","Rune javelin tips","Amethyst javelin tips","Dragon javelin tips"]},"FLETCHING_E_NAMES":{"added":[],"removed":["Feather","Arrow shaft","Headless arrow","Broad arrowheads","Adamant arrowtips","Ogre arrow shaft","Flighted ogre arrow","Wolfbone arrowtips","Unfinished broad bolts","Sapphire bolt tips","Emerald bolt tips"]},"FLETCHING_D_STYLE":{"textColor":"#ff16902d"}}}}
+{"version":1,"source":"https://raw.githubusercontent.com/cwen96/osrs-loot-filter/refs/heads/main/Iron_Filter.rs2f","commit":"a7a3dc0aa1b2356fcd2f9307c29dcda39aabf17b","revisionUrl":"https://raw.githubusercontent.com/cwen96/osrs-loot-filter/a7a3dc0aa1b2356fcd2f9307c29dcda39aabf17b/Iron_Filter.rs2f","sourceHash":"4ae23d579ebfe432c03a3e2991dcc68249505087","name":"Iron Filter","description":"A Filter for the Ironman Experience.     Turn off GE value and enjoy!","config":{"enabledModules":{},"inputConfigs":{"ENABLE_DUKE_SUCELLUS_PERFECT":true,"ENABLE_LEVIATHAN_PERFECT":true,"ENABLE_VARDORVIS_PERFECT":true,"ENABLE_WHISPERER_PERFECT":true,"ENABLE_ZALCANO_MVP":true,"ZALCANO_MVP_SOUND":2596,"WHISPERER_PERFECT_SOUND":2596,"ENABLE_VETION_AND_CALVARION_MVP":true,"VETION_AND_CALVARION_MVP_SOUND":2596,"ENABLE_VENENATIS_AND_SPINDEL_MVP":true,"VENENATIS_AND_SPINDEL_MVP_SOUND":2596,"VARDORVIS_PERFECT_SOUND":2596,"ENABLE_NIGHTMARE_MVP":true,"NIGHTMARE_MVP_SOUND":2596,"ENABLE_NEX_MVP":true,"NEX_MVP_SOUND":2596,"LEVIATHAN_PERFECT_SOUND":2596,"ENABLE_HUEYCOATL_MVP":true,"HUEYCOATL_MVP_SOUND":2596,"DUKE_SUCELLUS_PERFECT_SOUND":2596}}}
 */
