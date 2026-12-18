@@ -323,7 +323,7 @@ type: style
 group: Styles
 exampleItem: Shark
 */
-#define MYFOOD_STYLE textColor = "#ffff0000";backgroundColor = "#00ffffff";fontType = 1;menuSort = 7500;
+#define MYFOOD_STYLE textColor = "#ffffffff";backgroundColor = "#00ffffff";fontType = 1;menuSort = 7500;
 
 /*@ define:input:food_and_pots
 label: Potion Style
@@ -331,7 +331,7 @@ type: style
 group: Styles
 exampleItem: Saradomin brew(4)
 */
-#define MYPOTS_STYLE textColor = "#ff0500ff";backgroundColor = "#00ffffff";fontType = 2;showLootbeam = true;menuSort = 7500;
+#define MYPOTS_STYLE textColor = "#ffff9c9c";backgroundColor = "#00ffffff";fontType = 2;showLootbeam = true;menuSort = 7500;
 
 /* MOVED: the "My Food and Potions" rules now live just above the
    Miscellaneous Uniques module, so location-specific Hide/Show/Supply
@@ -343,7 +343,7 @@ type: style
 group: Styles
 exampleItem: Wild pie
 */
-#define SUPPLY_DROP_STYLE hidden = false;textColor = "#ffff0000";fontType = 1;menuSort = 5000;
+#define SUPPLY_DROP_STYLE hidden = false;textColor = "#ffffffff";fontType = 1;menuSort = 5000;
 	
 #define SUPPLY_DROP_RULESET(_area, _name) rule (area:_area && name:_name && (!ownership:2 || SHOW_OTHER_DROPS)) {SUPPLY_DROP_STYLE}
 
@@ -22991,5 +22991,5 @@ rule (value:>=FALLBACK_VALUE_C) {FALLBACK_C_STYLE}
 rule (value:>=FALLBACK_VALUE_D) {FALLBACK_D_STYLE}
 rule (value:>=FALLBACK_VALUE_E) {FALLBACK_E_STYLE}
 /*@ define:sitemeta
-{"version":1,"source":"https://raw.githubusercontent.com/cwen96/osrs-loot-filter/refs/heads/main/Iron_Filter.rs2f","commit":"a7a3dc0aa1b2356fcd2f9307c29dcda39aabf17b","revisionUrl":"https://raw.githubusercontent.com/cwen96/osrs-loot-filter/a7a3dc0aa1b2356fcd2f9307c29dcda39aabf17b/Iron_Filter.rs2f","sourceHash":"4ae23d579ebfe432c03a3e2991dcc68249505087","name":"Iron Filter","description":"A Filter for the Ironman Experience.     Turn off GE value and enjoy!","config":{"enabledModules":{},"inputConfigs":{"ENABLE_DUKE_SUCELLUS_PERFECT":true,"ENABLE_LEVIATHAN_PERFECT":true,"ENABLE_VARDORVIS_PERFECT":true,"ENABLE_WHISPERER_PERFECT":true,"ENABLE_ZALCANO_MVP":true,"ZALCANO_MVP_SOUND":2596,"WHISPERER_PERFECT_SOUND":2596,"ENABLE_VETION_AND_CALVARION_MVP":true,"VETION_AND_CALVARION_MVP_SOUND":2596,"ENABLE_VENENATIS_AND_SPINDEL_MVP":true,"VENENATIS_AND_SPINDEL_MVP_SOUND":2596,"VARDORVIS_PERFECT_SOUND":2596,"ENABLE_NIGHTMARE_MVP":true,"NIGHTMARE_MVP_SOUND":2596,"ENABLE_NEX_MVP":true,"NEX_MVP_SOUND":2596,"LEVIATHAN_PERFECT_SOUND":2596,"ENABLE_HUEYCOATL_MVP":true,"HUEYCOATL_MVP_SOUND":2596,"DUKE_SUCELLUS_PERFECT_SOUND":2596}}}
+{"version":1,"source":"https://raw.githubusercontent.com/cwen96/osrs-loot-filter/refs/heads/main/Iron_Filter.rs2f","commit":"a7a3dc0aa1b2356fcd2f9307c29dcda39aabf17b","revisionUrl":"https://raw.githubusercontent.com/cwen96/osrs-loot-filter/a7a3dc0aa1b2356fcd2f9307c29dcda39aabf17b/Iron_Filter.rs2f","sourceHash":"4ae23d579ebfe432c03a3e2991dcc68249505087","name":"Iron Filter","description":"A Filter for the Ironman Experience.     Turn off GE value and enjoy!","config":{"enabledModules":{},"inputConfigs":{"ENABLE_DUKE_SUCELLUS_PERFECT":true,"ENABLE_LEVIATHAN_PERFECT":true,"ENABLE_VARDORVIS_PERFECT":true,"ENABLE_WHISPERER_PERFECT":true,"ENABLE_ZALCANO_MVP":true,"ZALCANO_MVP_SOUND":2596,"WHISPERER_PERFECT_SOUND":2596,"ENABLE_VETION_AND_CALVARION_MVP":true,"VETION_AND_CALVARION_MVP_SOUND":2596,"ENABLE_VENENATIS_AND_SPINDEL_MVP":true,"VENENATIS_AND_SPINDEL_MVP_SOUND":2596,"VARDORVIS_PERFECT_SOUND":2596,"ENABLE_NIGHTMARE_MVP":true,"NIGHTMARE_MVP_SOUND":2596,"ENABLE_NEX_MVP":true,"NEX_MVP_SOUND":2596,"LEVIATHAN_PERFECT_SOUND":2596,"ENABLE_HUEYCOATL_MVP":true,"HUEYCOATL_MVP_SOUND":2596,"DUKE_SUCELLUS_PERFECT_SOUND":2596,"MYFOOD_STYLE":{"textColor":"#ffffffff"},"MYPOTS_STYLE":{"textColor":"#ffff9c9c"},"SUPPLY_DROP_STYLE":{"textColor":"#ffffffff"}}}}
 */
